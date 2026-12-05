@@ -5918,7 +5918,11 @@ details.older-exams[open] > summary {
 .tl-ord dt::after { content: ' = '; font-weight: 400; color: var(--ink-3); }
 .tl-kortliste { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
 .tl-kort { display: grid; gap: 10px; align-content: start; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--surface); scroll-margin-top: 90px; }
-.tl-ma { border-left: 4px solid var(--accent); }
+.tl-teori, .tl-okonomi { border-left: 4px solid var(--accent); }
+.tl-stjerne { color: var(--warn); }
+.tl-kilde { font-weight: 400; color: var(--ink-3); font-size: 0.9em; }
+.tl-delseksjon { display: grid; gap: 12px; }
+.tl-deltekst { margin: -6px 0 0; }
 .tl-kort-tittel { margin: 0; font-family: var(--font-head); font-size: 1.15rem; }
 .tl-knagg { margin: 0; padding: 8px 12px; border-radius: var(--r); background: var(--accent-soft); font-weight: 600; }
 .tl-husk { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; }
@@ -5932,3 +5936,7 @@ details.older-exams[open] > summary {
 .tl-oppgave p:last-child { margin: 0; }
 .tl-eksempel .md { margin: 0 0 8px; max-width: 75ch; }
 .tl-sjekk { list-style: '☐  '; }
+.reply-notes { margin-top: 6px !important; color: var(--ink-2); font-size: var(--fs-s); }
+.reply-reminder { margin-top: 8px; display: grid; gap: 6px; justify-items: start; }
+.reply-reminder p { margin: 0; font-size: var(--fs-s); }
+.reply-result .reply-next { margin-top: 10px; }
